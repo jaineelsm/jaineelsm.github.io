@@ -1,989 +1,111 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-
-        <title>
-        MY WEBPAGE
-        </title>
-        <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-        <link rel="icon" href="https://www.cse.iitb.ac.in/~jaineelsm/favicon.ico" type="image/x-icon">
-         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/css/bootstrap.min.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-        <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet" /> -->
-        
-
-        <link rel="stylesheet" type="text/css" href="bgimg.css">
-        <link rel="stylesheet" type="text/css" href="profile.css">
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
-
-        
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<style>
-
-
-@media screen and (min-width: 601px) {
-  div.example {
-    font-size: 80px;
-  }
-}
-
-@media screen and (max-width: 600px) {
-  div.example {
-    font-size: 30px;
-  }
-}
- 
-        	
-h1
-    {
- 	  text-align: center;
-    }
-
-
-body, html
- {
-  height: 100%;
-  margin: 0;
-  font-family: Arial;
- }
-
-
-
-
-
-
-
-
-#insta {
-  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
-  -webkit-background-clip: text;
-          /* Also define standard property for compatibility */
-          background-clip: text;
-  -webkit-text-fill-color: transparent;
-  
-  font-size: 200px; /* change this to change the size*/
-  
-}
-/* Style tab links */
-
-
-img {
-  border-radius: 50%;
-}
-
-.tablink
- {
-  background-color: #555;
-  color: white;
-  float: left;
-  border: none;
-  outline: none;
-  cursor: pointer;
-  padding: 14px 16px;
-  font-size: 15px;
-  width: 16.666%;
-}
-
-.tablink:hover
-  {
-  background-color: #777;
-  }
-/* Style the tab content (and add height:100% for full page content) */
-.tabcontent 
-{
-  color: white;
-  display: none;
-  padding: 100px 20px;
-  height: 100%;
-}
-
-
-
-/*///////////////////////////////////////////////////*/
-
-
-
-
-
-.caption {
-  position: absolute;
-  left: 0;
-  top: 50%;
-  width: 100%;
-  text-align: center;
-  color: #000;
-}
-
-.caption span.border {
-  background-color: #111;
-  color: #fff;
-  padding: 18px;
-  font-size: 25px;
-  letter-spacing: 10px;
-}
-
-h3 {
-  letter-spacing: 5px;
-  text-transform: uppercase;
-  font: 20px "Lato", sans-serif;
-  color: #111;
-}
-.zoom {
-  padding: 50px;
-  background-color: #bdaaca;
-  transition: transform .2s; /* Animation */
-  border-radius: 50%;
-  margin: 0 auto;
-}
-
-.zoom:hover {
-  transform: scale(1.2);
-
-.avatar{
-  vertical-align: middle;
-  width: 50px;
-  height: 50px;
-  border-radius: 50%;
-}
-.CourseTaken{
-  background-color: #e3e329;
-}
-
-.grad {
-  background-image: linear-gradient(to bottom right, red, yellow);
-}
-
-table {
-  font-family: arial, sans-serif;
-  border-collapse: collapse;
-  width: 100%;
-}
-
-td, th {
-  border: 1px solid black;
-  text-align: left;
-  padding: 8px;
-}
-
-tr:nth-child(even) {
-  background-color: #dddddd;
-}
-
-.fa {
-  padding: 20px;
-  font-size: 30px;
-  width: 30px;
-  text-align: center;
-  text-decoration: none;
-  margin: 5px 2px;
-  border-radius: 50%;
-}
-
-.fa:hover {
-    opacity: 0.7;
-}
-
-.fa-facebook {
-  background: #3B5998;
-  color: white;
-}
-
-
-.form-container
-{
-	background-color: #fff;
-    box-shadow: 0 16px 24px 2px rgba(0,0,0,0.14), 0 20px 30px 5px rgba(0,0,0,0.12), 0 8px 10px -5px rgba(0,0,0,0.3);
-    border-radius: 8px;	
-    font-family: 'Montserrat', Arial, Helvetica, sans-serif;
-}
-
-container {
-  background-color:#f1f1f1;
-  width:100%;
-  overflow:auto;
-  position:absolute;
-  top:138px;
-  bottom:0;
-  height:auto;
-
-/*.parallax{
-			height: 600px;
-			background-attachment: fixed;
-			background-position: center;
-			background-repeat: no-repeat;
-			background-size: cover;
-		}
-*/
-
-/*//////////////////////////////////////////////////////*/
-
-
-
-
-#Home {background-color: #2a0a41;}
-#About {background-color: orange;}
-#CSE_Website {background-color: green;}
-#Projects {background-color: blue;}
-#Team {background-color: purple;}
-#Team {background-color: grey;}
-
-
-
-
-
-
-
-
-
-
-/*
-border: 1px solid black;
-
-  padding: 8px;
-  text-align: left;
-  border-spacing: 1px;
-
-table#t01 tr:nth-child(even) {
-  background-color: #F8FAF1;
-}
-table#t01 tr:nth-child(odd) {
-  background-color: #ffa500;
-}
-table#t01 th
- {
-  color: white;
-  background-color: #1A0B3A;
-}
-table, th, td 
-{
-  border: 1px solid black;
-}
- th, td 
-{
-  padding: 15px;
-}*/
-
-
-</style>
-
-
-
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;text-align:center;vertical-align:middle}
-.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:1px;overflow:hidden;word-break:normal;border-color:black;}
-.tg .tg-9wq8{border-color:inherit;}
-.tg .tg-3lqi{font-weight:bold;font-family:Arial, Helvetica, sans-serif !important;;border-color:inherit;}
-</style>
-
-
-
-
-
-
-
-
-
-
-
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10120f">
+  <meta name="description" content="Jaineel Merchant — Software Engineer working across backend systems, NLP, text-to-speech and applied AI.">
+  <title>Jaineel Merchant — Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#10120f;--panel:#171a16;--panel2:#1d211b;--text:#f0f1e9;--muted:#a2a99b;--line:#30372d;--accent:#c5f36b;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 78% 0%,#28321d 0,transparent 34%),var(--bg);color:var(--text);font-family:Manrope, sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}a:hover{color:var(--accent)}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}.brand{font-weight:800;letter-spacing:-.04em;font-size:18px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:28px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--text)}
+    .eyebrow,.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.12em;font-size:11px;color:var(--accent)}.hero{min-height:640px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:70px;padding:90px 0 100px}.hero h1{font-size:clamp(48px,7vw,88px);line-height:1.02;letter-spacing:-.075em;margin:22px 0 26px;max-width:760px}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:#c1c7ba;max-width:610px;line-height:1.8}.actions{display:flex;gap:14px;align-items:center;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 18px;border:1px solid var(--line);border-radius:5px;font-size:13px;font-weight:700}.btn.primary{background:var(--accent);color:#171b12;border-color:var(--accent)}.btn:hover{transform:translateY(-2px);transition:.2s}.portrait{justify-self:end;width:min(100%,330px);aspect-ratio:4/5;border:1px solid #59614c;padding:10px;position:relative;background:linear-gradient(145deg,#28311e,#121510)}.portrait:before{content:"";position:absolute;inset:22px -14px -14px 22px;border:1px solid #c5f36b55;z-index:0}.portrait img{width:100%;height:100%;object-fit:cover;position:relative;z-index:1;filter:saturate(.78);background:#252a21}.portrait-note{position:absolute;z-index:2;bottom:22px;left:-35px;background:var(--accent);color:#171b12;padding:9px 13px;font:11px "DM Mono",monospace}
+    section{padding:94px 0;border-top:1px solid #ffffff12}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}.section-head h2{font-size:clamp(32px,4vw,48px);letter-spacing:-.06em;line-height:1.1;margin:10px 0 0}.section-head p{color:var(--muted);max-width:420px;font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}.about-copy{font-size:17px;color:#c4c9be}.about-copy p{margin:0 0 18px}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:20px;background:var(--panel);border:1px solid var(--line);min-height:112px}.fact strong{display:block;font-size:16px;margin-bottom:7px}.fact span{font-size:12px;color:var(--muted)}
+    .experience{display:grid;grid-template-columns:190px 1fr;gap:45px;padding:30px 0;border-top:1px solid var(--line)}.date{font:11px "DM Mono",monospace;color:var(--accent);padding-top:7px}.role{font-size:22px;font-weight:800;letter-spacing:-.04em}.company{color:var(--muted);font-size:14px;margin:3px 0 17px}.experience p{color:#bac1b3;max-width:740px;margin:0}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tag{border:1px solid var(--line);padding:5px 9px;border-radius:3px;color:#c4cbbb;font:10px "DM Mono",monospace}
+    .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.project{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);padding:25px;min-height:270px;display:flex;flex-direction:column}.project-num{font:11px "DM Mono",monospace;color:var(--accent)}.project h3{font-size:21px;letter-spacing:-.04em;line-height:1.2;margin:38px 0 12px}.project p{font-size:13px;color:var(--muted);margin:0 0 22px}.project .tags{margin-top:auto}
+    .stack{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stack-item{padding:20px;background:var(--panel);border:1px solid var(--line)}.stack-item h3{font:11px "DM Mono",monospace;color:var(--accent);text-transform:uppercase;letter-spacing:.1em;margin:0 0 13px}.stack-item p{font-size:13px;color:#c1c7ba;line-height:1.9;margin:0}
+    .contact{display:flex;align-items:center;justify-content:space-between;gap:35px;padding:35px;background:linear-gradient(110deg,#20281a,#171a16);border:1px solid #46513a}.contact h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;margin:8px 0}.contact p{color:var(--muted);margin:0}.footer{padding:28px 0 38px;color:#899184;font-size:11px;display:flex;justify-content:space-between;gap:20px}.footer a{color:var(--muted)}
+    @media(max-width:800px){.hero{grid-template-columns:1fr;gap:50px;padding:75px 0}.portrait{justify-self:start;width:250px;margin-left:14px}.about-grid{grid-template-columns:1fr;gap:30px}.projects{grid-template-columns:1fr}.project{min-height:220px}.stack{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head p{margin-top:18px}.experience{grid-template-columns:1fr;gap:10px}.contact{display:block}.contact .btn{margin-top:22px}}
+    @media(max-width:520px){.wrap{width:min(100% - 34px,var(--max))}.nav{height:66px}.navlinks{gap:13px;font-size:11px}.navlinks a:nth-child(2){display:none}.hero h1{font-size:54px}.lead{font-size:16px}section{padding:70px 0}.stack{grid-template-columns:1fr 1fr}.fact{padding:15px}.footer{display:block}.footer span{display:block;margin-top:8px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  </style>
 </head>
 <body>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<button class="tablink" onclick="openPage('Home', this, '#d32707')" id="defaultOpen">Home</button>
-<button class="tablink" onclick="openPage('About', this, 'orange')">About</button>
-<button class="tablink" onclick="openPage('Projects', this, 'blue')">Projects</button>
-<button class="tablink" onclick="openPage('Team', this, 'purple')">Team</button>
-<button  class="tablink" onclick="location.href = 'https://www.cse.iitb.ac.in'" target="_blank" >CSE Website</button>
-<button class="tablink" onclick="openPage('Feedback', this, 'grey')">Feedback</button>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div id="Home" class="tabcontent">
-
- <div class="bgimg-5">
-  <div class="caption">
-  <span class="border" style="font-size:4vw; opacity: 0.75;color: #f7f7f7 ">Ohayō</span>
-
-  </div>
-<!-- 
-  <img src="jaineel2.jpg" alt="Avatar"  style="width: 200px;"> -->
-</div>
-  
-
-
-<div style="color: #777;background-color:white;text-align:center;padding:50px 80px;text-align: justify;">
- <!--  <div id="header">
-  <img src="jaineel2.jpg" alt="img" class="size1280 center img-responsive"/>
-</div>
- -->
-
-
-<!-- <div class="container">                
-  <img src="jaineel2.jpg" class="center img-responsive " alt="img" width="250" height="200"> 
-</div>
- -->
- <div class="container">
-              <div class="jumbotron">
-                <img src="jaineel2.jpg"  width="40%" align="right" style="border-radius:50%" alt="">
-
-                <h2 style="font-family: 'Luckiest Guy', cursive;font-size:4vw;"></h2>
-    
-              <p style="color: #3b3636; font-size:2vw;" >JAINEEL MERCHANT</p>
-              <p style="color: #3b3636; font-size:2vw;">Coding Enthusiast</p>
-              <p style="color: #3b3636; font-size:2vw;">Sophomore CSE Department</p>
-    
-              </div>
-            </div>
-
-
-
-  <!-- <h3 style="text-align:center;  font-size:2vw;">JAINEEL MERCHANT</h3>
-  <h3 style="text-align:center;font-size:2vw;">Coding Enthusiast</h3>
-  <h3 style="text-align:center;font-size:2vw;">Sophomore CSE Department</h3>
-  <p></p> -->
-</div>
-
-
-
-
-
-<div class="bgimg-6">
-  <div class="caption">
-  <span class="border" style="font-size:3.5vw; opacity: 0.75;color: #f7f7f7 " >Acadamic Interests</span>
-  </div>
-</div>
-
-
-
-
-
-<div style="position:relative;">
-  <div style="color:#ddd;background-image: linear-gradient(to bottom right, red, #0bbff2);text-align:center;padding:50px 80px;text-align: justify;">
-  <p style="font-size:2vw;">Currently, Being in a rather immature phase of my sholastic life, my interests lie in fields that I don't completely understand. for a long time I was interested in Computer Graphics. Later in my life, when I found myself precariously close to mind-blowing works of amazing people, my interest shifted on to the fields of Game Development and Machine Learning and I am extremely enthusiastic about working in both of the fields. I also want to explore OS Architecture and Higher Level Programming</p>
-  </div>
-</div>
-
-
-
-
-<div class="bgimg-4">
-  <div class="caption">
-  <span class="border" style="font-size:2vw; opacity: 0.75;color: #f7f7f7">CONTACT</span>
-  </div>
-</div>
-
-
-<div style="position:relative; text-align:center;">
-  <div style="background-color:white;text-align:center;padding:50px 80px;text-align: justify;">
-  	<!-- <i class="fa-facebook" style="font-size:24px;"></i>
-
-
-<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" rel="stylesheet" />
-<i class="fa fa-instagram" id="insta" aria-hidden="true"></i>
-<i class="fa-facebook" id="insta" aria-hidden="true"></i> -->
-<div style="text-align:center;">
- <a href="https://www.facebook.com/jaineel.merchant"  class="fa fa-facebook" style="padding:50px;font-size:75px; color:#3B5998; text-decoration:none "> </a>
-
-<a href="https://www.instagram.com/jaineelsm_19/?hl=en"  id="insta" aria-hidden="true"  class="fa fa-instagram" style="padding:50px;font-size:75px;text-align:center; text-decoration:none "></a>
-</div>
-
-
-  </div>
-</div>
-
-
+  <div class="wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home">JM<span>.</span></a>
+      <div class="navlinks"><a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#contact">Contact</a></div>
+    </nav>
+    <main>
+      <header class="hero" id="home">
+        <div>
+          <div class="eyebrow">Software Engineer · Backend & Applied AI</div>
+          <h1>Building thoughtful <em>software systems.</em></h1>
+          <p class="lead">I work at the intersection of backend engineering, language technology and applied AI — turning complex problems into reliable products and systems.</p>
+          <div class="actions">
+            <a class="btn primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="btn" href="https://github.com/jaineelsm" target="_blank" rel="noreferrer">GitHub ↗</a>
+          </div>
         </div>
+        <div class="portrait">
+          <img src="jaineel2.jpg" alt="Portrait of Jaineel Merchant" onerror="this.onerror=null;this.src='jaineel.jpg'">
+          <div class="portrait-note">JAINEEL MERCHANT · ENGINEER</div>
+        </div>
+      </header>
 
+      <section id="about">
+        <div class="section-head"><div><div class="eyebrow">01 / About</div><h2>Engineering with<br>clarity and intent.</h2></div><p>Strong foundations in computer science, paired with hands-on experience building backend platforms and language-focused AI systems.</p></div>
+        <div class="about-grid">
+          <div class="about-copy">
+            <p>I'm a software engineer focused on building dependable systems for real-world use. My work spans backend architecture, NLP and text-to-speech workflows, evaluation infrastructure, and LLM-powered applications.</p>
+            <p>I graduated in Computer Science from IIT Bombay in 2022. I enjoy working on problems where performance, correctness and product experience have to come together.</p>
+          </div>
+          <div class="facts">
+            <div class="fact"><strong>IIT Bombay</strong><span>B.Tech, Computer Science · 2022</span></div>
+            <div class="fact"><strong>Backend systems</strong><span>APIs, distributed systems, infrastructure</span></div>
+            <div class="fact"><strong>Language technology</strong><span>NLP, TTS, text normalization</span></div>
+            <div class="fact"><strong>Applied AI</strong><span>LLM workflows, retrieval and evaluation</span></div>
+          </div>
+        </div>
+      </section>
 
+      <section id="experience">
+        <div class="section-head"><div><div class="eyebrow">02 / Experience</div><h2>Where I build.</h2></div><p>Working across product engineering and applied language technology.</p></div>
+        <article class="experience">
+          <div class="date">2025 — PRESENT</div>
+          <div>
+            <div class="role">Software Engineer</div>
+            <div class="company">Murf.ai</div>
+            <p>Building backend systems and language technology for AI-powered voice products. Work includes text-normalization quality and evaluation, multilingual TTS workflows, service reliability, and LLM-enabled product capabilities.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">NLP / TTS</span><span class="tag">Distributed systems</span><span class="tag">Evaluation</span><span class="tag">AWS</span></div>
+          </div>
+        </article>
+      </section>
 
+      <section id="work">
+        <div class="section-head"><div><div class="eyebrow">03 / Selected work</div><h2>Problems worth solving.</h2></div><p>A selection of engineering areas I've worked on, from language quality to production-grade AI workflows.</p></div>
+        <div class="projects">
+          <article class="project"><div class="project-num">01 — LANGUAGE SYSTEMS</div><h3>Text normalization at scale</h3><p>Improving how written text is interpreted for speech: contextual disambiguation, rule quality, regression coverage and benchmark-driven evaluation across domains.</p><div class="tags"><span class="tag">NLP</span><span class="tag">Benchmarking</span><span class="tag">TTS</span></div></article>
+          <article class="project"><div class="project-num">02 — APPLIED AI</div><h3>Agentic voice workflows</h3><p>Prototyping and engineering LLM-powered voice experiences that connect real-time speech, retrieval and backend tools to complete customer workflows.</p><div class="tags"><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">Real-time systems</span></div></article>
+          <article class="project"><div class="project-num">03 — PLATFORM ENGINEERING</div><h3>Reliable backend foundations</h3><p>Designing service and event-driven foundations with attention to asynchronous processing, data consistency, retries, observability and operational reliability.</p><div class="tags"><span class="tag">Python</span><span class="tag">Cloud</span><span class="tag">Architecture</span></div></article>
+        </div>
+      </section>
 
+      <section id="toolkit">
+        <div class="section-head"><div><div class="eyebrow">04 / Toolkit</div><h2>Tools of the trade.</h2></div><p>Technologies and disciplines I use to design, build and evaluate software.</p></div>
+        <div class="stack">
+          <div class="stack-item"><h3>Languages</h3><p>Python<br>C++<br>SQL<br>JavaScript</p></div>
+          <div class="stack-item"><h3>Backend & cloud</h3><p>FastAPI<br>AWS<br>Redis<br>Kafka · Kubernetes</p></div>
+          <div class="stack-item"><h3>AI & language</h3><p>LLMs · RAG<br>Embeddings<br>NLP · TTS<br>Evaluation</p></div>
+          <div class="stack-item"><h3>Engineering</h3><p>Distributed systems<br>API design<br>Performance<br>Reliability</p></div>
+        </div>
+      </section>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div id="About" class="tabcontent">
-  <h3 style="text-align:center; font-size:3vw;">About me ?</h3>
-  <h3 style="text-align:center; font-size:3vw;">I'M Almost an OTAKU<h3>
-  <p></p>
-
-
-
-
-<div class="bgimg-2">
-  <div class="caption">
-  <span class="border" style="font-size:2vw; opacity: 0.75;color: #f7f7f7 ">Courses Taken This Sem </span>
-
+      <section id="contact">
+        <div class="contact">
+          <div><div class="eyebrow">05 / Contact</div><h2>Let's build something useful.</h2><p>For work, collaboration or engineering conversations, find me on GitHub.</p></div>
+          <a class="btn primary" href="https://github.com/jaineelsm" target="_blank" rel="noreferrer">Connect on GitHub ↗</a>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"><span>© <span id="year"></span> Jaineel Merchant</span><span>Designed & built with care · <a href="#home">Back to top ↑</a></span></footer>
   </div>
-</div>
-
-<div class="container">
-	<div style="overflow-x:auto;">
-    
-    <table>
-    	<tr>
-    		<th>
-    			Course
-    		</th>
-    		<th>
-    			Course Name
-    		</th>
-    		<th>
-    			Course Credits
-    		</th>
-    		<th>
-    			Course Instructor
-    		</th>
-    		<th>
-    			Course Information
-    		</th>
-    	</tr>
-    	<tr>
-    		<td>
-    			CS 207
-    		</td>
-    		<td>
-    			Discrete Structures
-    		</td>
-    		<td>
-    			6
-    		</td>
-    		<td>
-    			 Prof.Manoj Prabhakaran
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=CS%20207">Course Details</a>
-    		</td>
-    	</tr>
-    	<tr>
-    		<td>
-    			CS 213
-    		</td>
-    		<td>
-    			Data Structures and Algorithms
-    		</td>
-    		<td>
-    			6
-    		</td>
-    		<td>
-    			Prof. Ajit Diwan
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=CS%20213">Course Details</a>
-    		</td>
-    	</tr>
-    	<tr>
-    		<td>
-    			CS 215
-    		</td>
-    		<td>
-    			Data Interpretation and Analysis
-    		</td>
-    		<td>
-    			6
-    		</td>
-    		<td>
-    			Prof. Ajit Rajwade<br>
-    			Prof. Suyash Awate
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=CS%20215">Course Details</a>
-    		</td>
-    	</tr>
-    	<tr>
-    		<td>
-    			CS 251
-    		</td>
-    		<td>
-    			Software Systems Lab
-    		</td>
-    		<td>
-    			8
-    		</td>
-    		<td>
-    			Prof. Sanyal Amitabh
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=CS%20251">Course Details</a>
-    		</td>
-    	</tr>
-    	<tr>
-    		<td>
-    			CS 293
-    		</td>
-    		<td>
-    			Data Structures and Algorithms Lab
-    		</td>
-    		<td>
-    			3 
-    		</td>
-    		<td>
-    			Prof. Ajit Diwan
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=CS%20293">Course Details</a>
-    		</td>
-    	</tr>
-    	<tr>
-    		<td>
-    			EE 101
-    		</td>
-    		<td>
-    			Introduction to Electrical and Electronics Circuits
-    		</td>
-    		<td>
-    			8
-    		</td>
-    		<td>
-    			Prof. Ashwin Tulapurkar
-    		</td>
-    		<td>
-    			<a href="http://www.iitb.ac.in/acadpublic/crsedetail.jsp?ccd=EE%20101">Course Details</a>
-    		</td>
-    	</tr>
-    </table>
-    </div>
-</div>
-
-
-
-
-<div class="bgimg-3">
-  <div class="caption">
-  <span class="border" style="font-size:2vw; opacity: 0.75;color: #f7f7f7 ">My TimeTable </span>
-
-
-<div class="container">
-	<div style="overflow-x:auto;">
-	
-  <br>
-  <br>
-<center>
-<table class="tg" style="background-image: linear-gradient(to bottom right, red, #ffdc00);">
-  <tr>
-    <th class="tg-9wq8">Day&Time</th>
-    <th class="tg-3lqi">8:30-9:30</th>
-    <th class="tg-3lqi">9:30-10:30</th>
-    <th class="tg-3lqi">10:30-11:30</th>
-    <th class="tg-3lqi">11:30-12:30<br></th>
-    <th class="tg-3lqi">2:00-3:30</th>
-    <th class="tg-3lqi" >3:30-5:00</th>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Monday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">CS 213</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">EE 101<br></td>
-    <td class="tg-9wq8" colspan="2">CS 293</td>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Tuesday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">CS 213</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">CS 251</td>
-    <td class="tg-9wq8" colspan="2">CS 215</td>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Wednesday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8" colspan="2"><br></td>
-    <td class="tg-9wq8">CS 207<br></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8" colspan="2"></td>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Thursday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">EE 101</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8">CS 213</td>
-    <td class="tg-9wq8" colspan="3">CS 251</td>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Friday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8" colspan="2"></td>
-    <td class="tg-9wq8">CS 207</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8" colspan="2"></td>
-  </tr>
-  <tr>
-    <td class="tg-3lqi">Saturday</td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8"></td>
-    <td class="tg-9wq8" colspan="2"></td>
-  </tr>
-</table>
-</center>
-
-</div>
-</div>
-</div>
-</div>
-</div>
-
-<!--  -->
-
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div id="Projects" class="tabcontent">
-  <h3 style="font-size:5vw; text-align:center;">Projects</h3>
-  <p></p>
-
-
- <div height="50%;" class="embed-responsive embed-responsive-16by9" >
-  <center>
-            <iframe width="738" height="415" src="https://www.youtube.com/embed/9evF9PnZ3dw" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
-</div>
-
-</div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div id="Team" class="tabcontent">
-	<div class="bgimg-7">
-<div class="caption">
-  <span class="border" style="background-color:black;font-size:5vw;color: #f7f7f7; position: relative;
-top: -100px;">MIND OPTIMIZERS</span>
- <!--  	<h3 style="text-align:center; font-size: 45px;">MIND OPTIMIZERS</h3> -->
-  <div class="container" style=" position: relative;
-top: -20px;">
-	<div style="width:100%; float:left ">
-	<a class= "center-align" href="index.html">
-		<div class="zoom">
-	<img src="jaineel.jpg" width="20%" align="right" style="border-radius:50%" alt=""> <br><br>
-  
-	<font face = "Verdana"  style="color: black; font-size:2vw;">Jaineel Merchant</font><br />
-  <a href="mailto:jaineelsm123@gmail.com?Subject=Hello%20again" target="_top" style="font-size:2vw;">Send Mail</a>
-
-	</a>
-    </div>
-	</div>
-
-	<div style="width:100%; float:left; padding-left:7%">
-	<a class= "center-align" href="../~manancr/index.html">
-		<div class="zoom">
-	<img src="manan.jpg" width="20%" align="right" style="border-radius:50%" alt=""> <br><br>
-	<font face = "Verdana"  style="color: black; font-size:2vw;">Manan Goyal</font><br />
-  <a href="mailto:manangoyal21stcentury@gmail.com?Subject=Hello%20again" target="_top" style="font-size:2vw;">Send Mail</a>
-<!-- 	<p style="color: black;">Manan Goyal</p> -->
-	</a>
-    </div>
-	</div>
-
-	<div style="width:100%; float:left; padding-left:5%">
-	<a class= "center-align" href="../~shivanshugour/index.html">
-		<div class="zoom">
-	<img src="shiv.jpg" width="20%" align="right" style="border-radius:50%" alt=""> <br><br>
-	<font face = "Verdana"  style="color: black; font-size:2vw;">Shivanshu Gour</font><br />
-  <a href="mailto:gourshivanshu8241@gmail.com?Subject=Hello%20again" target="_top" style="font-size:2vw;">Send Mail</a>
-	</a>
-    </div>
-	</div>
-
-</div>
-</div>
-</div>
-</div>
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<div id="Feedback" class="tabcontent">
-  <h3 style="font-size:5vw;">Feedback Form</h3>
-  
-        <div class="container">
-
-            <div class="row">
-
-                <div class="col-xl-8 offset-xl-2 py-5">
-
-                    <h1>Contact/Feedback form </h1>
-
-                    <p class="lead">Send me some smiles. :)</p>
-
-                    <!-- We're going to place the form here in the next step -->
-                    <form id="contact-form"  role="form">
-
-    <div class="messages"></div>
-
-    <div class="controls">
-
-        <div class="row">
-            <div class="col-md-6">
-                <div class="form-group">
-                    <label for="form_name">Firstname *</label>
-                    <input id="form_name" type="text" name="name" class="form-control" placeholder="Please enter your firstname *" required="required" data-error="Firstname is required.">
-                    <div class="help-block with-errors"></div>
-                </div>
-            </div>
-            <div class="col-md-6">
-                <div class="form-group">
-                    <label for="form_lastname">Lastname *</label>
-                    <input id="form_lastname" type="text" name="surname" class="form-control" placeholder="Please enter your lastname *" required="required" data-error="Lastname is required.">
-                    <div class="help-block with-errors"></div>
-                </div>
-            </div>
-        </div>
-     
-        <div class="row">
-            <div class="col-md-12">
-                <div class="form-group">
-                    <label for="form_message">Message *</label>
-                    <textarea id="form_message" name="message" class="form-control" placeholder="Message for me *" rows="4" required="required" data-error="Please, leave us a message."></textarea>
-                    <div class="help-block with-errors"></div>
-                </div>
-            </div>
-            <div class="col-md-12">
-                <input type="submit" class="btn btn-success btn-send" value="Send message">
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-12">
-                <p class="text-muted">
-                    <strong>*</strong> These fields are required.</p>
-            </div>
-                <a href="index.html" style="background-color:black;font-size:35px;" class="nav-item nav-link active"><h1>Go back to Home</h1></a>
-        </div>
-    </div>
-
-</form>
-
-                </div>
-
-            </div>
-
-        </div>
-</div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<script>
-function openPage(pageName,elmnt,color)
- {
-  var i, tabcontent, tablinks;
-  tabcontent = document.getElementsByClassName("tabcontent");
-  for (i = 0; i < tabcontent.length; i++) 
-  {
-    tabcontent[i].style.display = "none";
-  }
-  tablinks = document.getElementsByClassName("tablink");
-  for (i = 0; i < tablinks.length; i++)
-   {
-    tablinks[i].style.backgroundColor = "";
-  }
-  document.getElementById(pageName).style.display = "block";
-  elmnt.style.backgroundColor = color;
-}
-
-document.getElementById("defaultOpen").click();
-
-
-
-
-// Get the element with id="defaultOpen" and click on it
-// document.getElementById("defaultOpen").click();
-</script>
-
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
