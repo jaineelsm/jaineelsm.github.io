@@ -237,7 +237,7 @@
     const study = caseStudies[index]; if (!study) return;
     const button = document.createElement('button');
     button.className = 'case-toggle'; button.type = 'button'; button.setAttribute('aria-expanded','false');
-    button.innerHTML = '<span class="plus" aria-hidden="true">+</span> Explore engineering details';
+    button.innerHTML = '<span class="plus" aria-hidden="true">+</span><span>Explore engineering details</span>';
     const detail = document.createElement('div'); detail.className = 'case-detail'; detail.hidden = false;
     const inner = document.createElement('div');
     inner.className = 'case-detail-inner';
@@ -250,6 +250,20 @@
       button.lastElementChild.textContent = open ? 'Close details' : 'Explore engineering details';
     });
   });
+
+  // Rotate the hero statement without shifting the layout.
+  const rotatingWord = document.getElementById('rotatingWord');
+  if (rotatingWord && !reduceMotion) {
+    const phrases = ['AI work in production.', 'backend systems scale.', 'language technology works.', 'complexity feel simple.'];
+    let phraseIndex = 0;
+    window.setInterval(() => {
+      phraseIndex = (phraseIndex + 1) % phrases.length;
+      rotatingWord.animate([{opacity:1,transform:'translateY(0)'},{opacity:0,transform:'translateY(8px)'}],{duration:180,fill:'forwards'}).onfinish = () => {
+        rotatingWord.textContent = phrases[phraseIndex];
+        rotatingWord.animate([{opacity:0,transform:'translateY(-8px)'},{opacity:1,transform:'translateY(0)'}],{duration:260,fill:'forwards'});
+      };
+    }, 3200);
+  }
 
   // Keep navigation context visible while scrolling.
   const sections = [...document.querySelectorAll('main section[id]')];
