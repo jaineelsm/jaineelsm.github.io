@@ -96,6 +96,45 @@
       .btn { padding:9px 10px; }
     }
 
+  
+    /* Final phone/tablet hardening: stack the portrait, caption and terminal panel. */
+    @media (max-width: 850px) {
+      .hero { grid-template-columns: minmax(0,1fr) !important; min-width:0; }
+      .hero > * { min-width:0; }
+      .portrait {
+        display:flex !important; flex-direction:column !important; align-items:stretch !important;
+        justify-self:center !important; width:min(100%, 310px) !important; height:auto !important;
+        aspect-ratio:auto !important; box-sizing:border-box !important; overflow:visible !important;
+        margin:18px auto 0 !important; padding:8px !important;
+      }
+      .portrait img {
+        position:relative !important; display:block !important; flex:0 0 auto !important;
+        width:100% !important; height:auto !important; aspect-ratio:4 / 5 !important;
+        object-fit:cover !important;
+      }
+      .portrait-note {
+        position:static !important; display:inline-block !important; flex:0 0 auto !important;
+        width:max-content; max-width:100%; box-sizing:border-box; margin:10px 0 0 !important;
+        overflow-wrap:anywhere;
+      }
+      .portrait .terminal-card {
+        position:static !important; inset:auto !important; flex:0 0 auto !important;
+        width:100% !important; max-width:100% !important; min-width:0 !important;
+        box-sizing:border-box !important; margin:14px 0 0 !important;
+        transform:none !important;
+      }
+      .terminal-top, .terminal-body { min-width:0; box-sizing:border-box; }
+      .terminal-top span { min-width:0; overflow-wrap:anywhere; }
+      .terminal-body p { white-space:normal; overflow-wrap:anywhere; }
+    }
+    @media (max-width: 540px) {
+      .portrait { width:min(100%, 290px) !important; }
+      .portrait:before { inset:12px -7px -7px 12px !important; pointer-events:none; }
+      .portrait .terminal-card { padding:0 !important; }
+      .terminal-body { padding:12px !important; }
+      .terminal-body p { font-size:clamp(10px, 2.8vw, 12px) !important; }
+    }
+
   </style>
 </head>
 <body>
@@ -232,6 +271,16 @@
 
 <script>
 (() => {
+
+  // Remove ChatGPT's referral query from the visible URL; keep unrelated parameters.
+  try {
+    const cleanUrl = new URL(window.location.href);
+    if (cleanUrl.searchParams.has('utm_source')) {
+      cleanUrl.searchParams.delete('utm_source');
+      const query = cleanUrl.searchParams.toString();
+      window.history.replaceState({}, document.title, cleanUrl.pathname + (query ? '?' + query : '') + cleanUrl.hash);
+    }
+  } catch (_) {}
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const progress = document.getElementById('scrollProgress');
   const updateProgress = () => {
