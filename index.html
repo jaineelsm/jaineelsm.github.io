@@ -104,6 +104,7 @@
           <article class="work-card"><h4>Backend architecture & technical leadership</h4><p>Designed asynchronous services with FastAPI, Celery, AWS SQS and Redis Streams for decoupled AI workloads. Led and mentored four engineers through technical design, implementation and delivery, supporting their growth into Associate Software Engineer roles.</p><div class="tags"><span class="tag">Celery</span><span class="tag">AWS SQS</span><span class="tag">Redis Streams</span><span class="tag">Leadership</span></div></article>
           <article class="work-card"><h4>Language models & speech quality</h4><p>Built speech-data quality checks using PESQ, DNSMOS and learned audio-aesthetic models. Designed and evaluated a French POS tagging model using Flair and distilled multilingual embeddings, balancing tagging quality, tokenizer compatibility and inference latency.</p><div class="tags"><span class="tag">PESQ</span><span class="tag">DNSMOS</span><span class="tag">Flair</span></div></article>
           <article class="work-card"><h4>Model serving & deployment automation</h4><p>Built a FastAPI microservice integrating AI4Bharat XlitEngine on AWS EC2 for real-time multilingual transliteration and normalization. Automated Docker image builds with self-terminating EC2 instances and multi-stage builds, reducing idle compute and supporting encrypted model delivery and license enforcement.</p><div class="tags"><span class="tag">AWS EC2</span><span class="tag">Docker</span><span class="tag">FastAPI</span></div></article>
+          <article class="work-card"><h4>Agentic AI & real-time voice workflows</h4><p>Built a multi-channel AI agent platform across SMS, email and voice, using GPT-4.1 orchestration and tool calling to automate customer workflows such as bookings, payments and CRM updates. Engineered real-time voice agents with LiveKit and Vonage, coordinating streaming ASR, LLM and TTS with barge-in support. Built RAG ingestion and retrieval over versioned knowledge bases, and asynchronous FastAPI services with SQS, DynamoDB and Redis for reliable workflow execution, retries and deduplication.</p><div class="tags"><span class="tag">GPT-4.1</span><span class="tag">Tool calling</span><span class="tag">LiveKit</span><span class="tag">Vonage</span><span class="tag">RAG</span><span class="tag">SQS</span></div></article>
         </div>
       </article>
 
@@ -194,26 +195,6 @@
     revealTargets.forEach(el => revealObserver.observe(el));
   } else revealTargets.forEach(el => el.classList.add('is-visible'));
 
-  // Count-up metrics once, when the metrics strip is seen.
-  const counters = document.querySelectorAll('[data-count]');
-  const countUp = el => {
-    const target = Number(el.dataset.count), suffix = el.dataset.suffix || '';
-    if (reduceMotion) { el.textContent = target + suffix; return; }
-    const start = performance.now(), duration = 1250;
-    const tick = now => {
-      const t = Math.min((now - start) / duration, 1), eased = 1 - Math.pow(1 - t, 4);
-      el.textContent = Math.round(target * eased) + suffix;
-      if (t < 1) requestAnimationFrame(tick);
-    };
-    requestAnimationFrame(tick);
-  };
-  if ('IntersectionObserver' in window) {
-    const metricObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-      if (entry.isIntersecting) { counters.forEach(countUp); metricObserver.disconnect(); }
-    }), {threshold:0.4});
-    const strip = document.querySelector('.metrics'); if (strip) metricObserver.observe(strip);
-  } else counters.forEach(countUp);
-
   // Expandable engineering case studies: problem → design → outcome.
   const caseStudies = [
     {problem:'Language-specific rules were coupled to the central processing pipeline, making new locale support expensive to maintain.',design:'A resolver-manager architecture routes each locale to an isolated plugin. Each plugin composes language rules, G2P and normalisation for locale-specific text patterns.',flow:['Input text','Locale resolver','Language plugin','Rules + G2P','Speech-ready text'],outcome:'New-language onboarding moved from two weeks to three days — an 80% reduction.'},
@@ -223,7 +204,8 @@
     {problem:'Multilingual speech datasets need consistent annotation, phonetic validation and audio-quality review.',design:'Distributed FastAPI services with MongoDB and Redis support concurrent text–audio annotation workflows, IPA validation and audio evaluation. Automated dataset validation and parallel evaluation improve throughput.',flow:['Text + audio','Annotation API','IPA validation','Audio evaluation','Dataset'],outcome:'A reusable annotation and evaluation foundation for multilingual TTS data workflows.'},
     {problem:'AI workloads need asynchronous execution without coupling long-running processing to request handling.',design:'FastAPI services dispatch work through Celery and AWS SQS, with Redis Streams supporting asynchronous coordination and decoupled processing.',flow:['API request','Task dispatch','SQS / Celery','Worker execution','Result'],outcome:'Decoupled backend services for concurrent AI workload processing; mentored a four-person engineering team.'},
     {problem:'Speech model quality depends on data quality and linguistic tagging, not just model inference.',design:'Speech samples are checked using PESQ, DNSMOS and learned audio-aesthetic models. French POS tagging was evaluated with Flair and distilled multilingual embeddings, balancing accuracy, tokenizer compatibility and latency.',flow:['Speech samples','Quality metrics','Filter / review','POS tagging','TTS pipeline'],outcome:'More systematic speech-data filtering and model evaluation for production TTS workflows.'},
-    {problem:'Production text normalisation and transliteration needed a deployable service and repeatable distribution workflow.',design:'A FastAPI service integrated AI4Bharat XlitEngine on EC2. Docker multi-stage builds and self-terminating build instances reduced idle compute; encrypted model delivery and license enforcement supported enterprise distribution.',flow:['Text request','FastAPI','XlitEngine','Normalise / transliterate','Response'],outcome:'A cloud-hosted real-time multilingual transliteration and normalisation service.'}
+    {problem:'Production text normalisation and transliteration needed a deployable service and repeatable distribution workflow.',design:'A FastAPI service integrated AI4Bharat XlitEngine on EC2. Docker multi-stage builds and self-terminating build instances reduced idle compute; encrypted model delivery and license enforcement supported enterprise distribution.',flow:['Text request','FastAPI','XlitEngine','Normalise / transliterate','Response'],outcome:'A cloud-hosted real-time multilingual transliteration and normalisation service.'},
+    {problem:'Customer workflows were spread across messaging, voice and backend systems, with conversational context and actions needing to stay consistent.',design:'GPT-4.1 orchestration and tool calling route intents to booking, payment and CRM actions. LiveKit and Vonage carry real-time voice, coordinating streaming ASR, LLM and TTS with barge-in. RAG retrieves from versioned knowledge; FastAPI services use SQS, DynamoDB and Redis for asynchronous execution, retries and deduplication.',flow:['SMS / email / voice','ASR + GPT-4.1','Tool routing','RAG / CRM / payments','Workflow result'],outcome:'A multi-channel agent platform connecting real-time conversation to operational customer workflows.'}
   ];
   document.querySelectorAll('.work-card').forEach((card, index) => {
     const study = caseStudies[index]; if (!study) return;
