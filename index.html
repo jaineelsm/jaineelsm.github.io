@@ -25,9 +25,27 @@
     @media(max-width:850px){.hero{grid-template-columns:1fr;gap:45px;padding:70px 0}.portrait{justify-self:start;width:245px;margin-left:12px}.about-grid{grid-template-columns:1fr;gap:25px}.workstreams{margin-left:0}.project-grid{grid-template-columns:1fr 1fr}.stack{grid-template-columns:1fr 1fr}.section-head{display:block}.section-head>p{margin-top:15px}.role-top,.role-secondary{grid-template-columns:1fr;gap:8px}.metrics{grid-template-columns:1fr 1fr}.contact{display:block}.contact-links{margin-top:20px}}
     @media(max-width:540px){.wrap{width:calc(100% - 34px)}.nav{height:65px}.navlinks{gap:12px;font-size:10px}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}.hero h1{font-size:53px}.lead{font-size:15px}.metrics{margin-top:0;margin-bottom:48px}.metric strong{font-size:24px}section{padding:66px 0}.workstreams,.project-grid,.research-list{grid-template-columns:1fr}.fact-grid{gap:8px}.footer{display:block}.footer span{display:block;margin-top:7px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+  
+    /* Interactive portfolio layer */
+    body{overflow-x:hidden}.scroll-progress{position:fixed;z-index:1000;top:0;left:0;width:100%;height:2px;background:#ffffff12}.scroll-progress span{display:block;height:100%;width:0;background:var(--accent);box-shadow:0 0 12px #c7f36b88}
+    .ambient{position:fixed;z-index:-1;pointer-events:none;width:420px;height:420px;border-radius:50%;filter:blur(110px);opacity:.09;transition:transform .25s ease}.ambient-one{top:12%;right:-190px;background:#c7f36b}.ambient-two{bottom:2%;left:-250px;background:#5287a0}
+    .hero-caption{display:flex;align-items:center;gap:10px;margin-top:20px;color:var(--muted);font:10px "DM Mono",monospace;letter-spacing:.07em;text-transform:uppercase}.pulse-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 #c7f36b88;animation:pulse 2s infinite}
+    @keyframes pulse{70%{box-shadow:0 0 0 8px #c7f36b00}100%{box-shadow:0 0 0 0 #c7f36b00}}
+    .terminal-card{position:absolute;z-index:3;right:-34px;bottom:-74px;width:300px;background:#10150f;border:1px solid #47513c;box-shadow:0 18px 55px #0008;transform:rotate(-2deg)}.portrait{margin-bottom:62px}.terminal-top{height:30px;border-bottom:1px solid #ffffff12;display:flex;align-items:center;gap:5px;padding:0 10px}.terminal-top i{width:6px;height:6px;border-radius:50%;background:#58634a}.terminal-top span{margin-left:auto;color:#7f8976;font:9px "DM Mono",monospace}.terminal-body{padding:12px 14px}.terminal-body p{font:10px "DM Mono",monospace;color:#b7c0ae;margin:7px 0}.terminal-body b{color:#66735b;margin-right:9px}.terminal-status{color:#8e9c80!important}.terminal-status em{font-style:normal;color:var(--accent)}.cursor{color:var(--accent);animation:blink 1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}
+    .metric{position:relative;overflow:hidden;transition:transform .25s,border-color .25s,background .25s}.metric:after{content:"";position:absolute;inset:auto -25% -75% -25%;height:100%;background:radial-gradient(ellipse,#c7f36b13,transparent 65%);opacity:0;transition:opacity .25s}.metric:hover{transform:translateY(-5px);border-color:#718452;background:#192016}.metric:hover:after{opacity:1}.metric strong{font-variant-numeric:tabular-nums}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}.reveal.is-visible{opacity:1;transform:translateY(0)}.work-card,.project,.research,.stack-item{transition:transform .25s,border-color .25s,background .25s}.work-card:hover,.project:hover,.research:hover,.stack-item:hover{transform:translateY(-4px);border-color:#65774b}
+    .work-card{position:relative}.case-toggle{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:0;border:0;background:none;color:var(--accent);font:10px "DM Mono",monospace;cursor:pointer}.case-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:4px}.case-toggle .plus{display:inline-grid;place-items:center;width:18px;height:18px;border:1px solid #65774b;border-radius:50%;font:14px Manrope;transition:transform .25s}.work-card.is-open .case-toggle .plus{transform:rotate(45deg)}.case-detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}.case-detail>div{overflow:hidden}.case-detail-inner{margin-top:0;padding-top:0;border-top:0 solid var(--line);color:#bdc6b6;font-size:11px;line-height:1.75}.work-card.is-open .case-detail{grid-template-rows:1fr}.work-card.is-open .case-detail-inner{margin-top:14px;padding-top:13px;border-top-width:1px}.case-detail strong{color:var(--text)}.flowline{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:10px 0}.flowline span{padding:5px 7px;background:#242d1f;border:1px solid #3b4931;border-radius:3px;color:#d4ddc7;font:9px "DM Mono",monospace}.flowline b{color:var(--accent);font-size:10px}
+    .role-block,.role-secondary{position:relative}.role-block:before,.role-secondary:before{content:"";position:absolute;left:5px;top:38px;width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px #c7f36b18}.role-block .role-top,.role-secondary>div:last-child{position:relative}.navlinks a.active{color:var(--accent)}
+    .project{cursor:default}.project:before{content:"↗";align-self:flex-end;color:var(--accent);font-size:15px;opacity:.45;transition:transform .2s,opacity .2s}.project:hover:before{opacity:1;transform:translate(3px,-3px)}.stack-item{cursor:default}
+    @media(max-width:850px){.terminal-card{right:-10px;bottom:-65px;width:260px}.portrait{margin-bottom:58px}.role-block:before,.role-secondary:before{left:0}}
+    @media(max-width:540px){.terminal-card{position:relative;right:auto;bottom:auto;width:calc(100% + 24px);margin:16px 0 0 -12px;transform:none}.portrait{margin-bottom:0}.hero-caption{font-size:9px}.case-detail-inner{font-size:10px}}
+    @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.pulse-dot,.cursor{animation:none}.ambient{display:none}*{scroll-behavior:auto!important}}
+
   </style>
 </head>
 <body>
+<div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+<div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
 <div class="wrap">
   <nav class="nav" aria-label="Main navigation">
     <a class="brand" href="#home">JM<b>.</b></a>
@@ -37,10 +55,11 @@
     <header class="hero" id="home">
       <div>
         <div class="eyebrow">Software Engineer · Backend · AI Infrastructure</div>
-        <h1>I build systems that make <em>AI work in production.</em></h1>
+        <h1>I build systems that make <em><span id="rotatingWord">AI work in production.</span></em></h1>
+        <div class="hero-caption"><span class="pulse-dot"></span><span id="heroCaption">Backend engineering · AI infrastructure · Language technology</span></div>
         <p class="lead">I’m Jaineel Merchant, a software engineer working across backend architecture, multilingual NLP, speech systems and ML infrastructure. I like owning hard engineering problems end to end—from system design and implementation to evaluation, performance and production reliability.</p>
         <div class="actions">
-          <a class="btn primary" href="#experience">Explore experience ↘</a>
+          <a class="btn primary" href="#experience">Explore experience <span aria-hidden="true">↘</span></a>
           <a class="btn" href="https://github.com/jaineelsm" target="_blank" rel="noreferrer">GitHub ↗</a>
           <a class="btn" href="mailto:jaineelsm123@gmail.com">Email ↗</a>
         </div>
@@ -48,14 +67,15 @@
       <div class="portrait">
         <img src="jaineel2.jpg" alt="Portrait of Jaineel Merchant" onerror="this.onerror=null;this.src='jaineel.jpg'">
         <div class="portrait-note">JAINEEL MERCHANT · ENGINEER</div>
+        <div class="terminal-card"><div class="terminal-top"><i></i><i></i><i></i><span>engineering.log</span></div><div class="terminal-body"><p><b>01</b> architecting distributed systems</p><p><b>02</b> optimising model inference</p><p><b>03</b> building multilingual AI</p><p class="terminal-status">status: <em>shipping</em><span class="cursor">_</span></p></div></div>
       </div>
     </header>
 
     <div class="metrics" aria-label="Selected engineering outcomes">
-      <div class="metric"><strong>80%</strong><span>Faster language onboarding</span></div>
-      <div class="metric"><strong>60%</strong><span>Lower model memory footprint</span></div>
-      <div class="metric"><strong>100×</strong><span>Lower cached inference latency</span></div>
-      <div class="metric"><strong>100+</strong><span>Production services migrated</span></div>
+      <div class="metric"><strong data-count="80" data-suffix="%">0%</strong><span>Faster language onboarding</span></div>
+      <div class="metric"><strong data-count="60" data-suffix="%">0%</strong><span>Lower model memory footprint</span></div>
+      <div class="metric"><strong data-count="100" data-suffix="×">0×</strong><span>Lower cached inference latency</span></div>
+      <div class="metric"><strong data-count="100" data-suffix="+">0+</strong><span>Production services migrated</span></div>
     </div>
 
     <section id="about">
@@ -161,6 +181,94 @@
   </main>
   <footer class="footer"><span>© <span id="year"></span> Jaineel Merchant</span><span>Built with care · <a href="#home">Back to top ↑</a></span></footer>
 </div>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<script>
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const progress = document.getElementById('scrollProgress');
+  const updateProgress = () => {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (progress) progress.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + '%';
+  };
+  window.addEventListener('scroll', updateProgress, {passive:true}); updateProgress();
+
+  // Reveal sections and cards as they enter the viewport.
+  const revealTargets = document.querySelectorAll('section,.metric,.role-block,.role-secondary,.work-card,.project,.research,.stack-item,.contact');
+  revealTargets.forEach((el, i) => { el.classList.add('reveal'); if (el.classList.contains('work-card') || el.classList.contains('project') || el.classList.contains('stack-item')) el.style.transitionDelay = (i % 4) * 55 + 'ms'; });
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); }
+    }), {threshold:0.12});
+    revealTargets.forEach(el => revealObserver.observe(el));
+  } else revealTargets.forEach(el => el.classList.add('is-visible'));
+
+  // Count-up metrics once, when the metrics strip is seen.
+  const counters = document.querySelectorAll('[data-count]');
+  const countUp = el => {
+    const target = Number(el.dataset.count), suffix = el.dataset.suffix || '';
+    if (reduceMotion) { el.textContent = target + suffix; return; }
+    const start = performance.now(), duration = 1250;
+    const tick = now => {
+      const t = Math.min((now - start) / duration, 1), eased = 1 - Math.pow(1 - t, 4);
+      el.textContent = Math.round(target * eased) + suffix;
+      if (t < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  if ('IntersectionObserver' in window) {
+    const metricObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) { counters.forEach(countUp); metricObserver.disconnect(); }
+    }), {threshold:0.4});
+    const strip = document.querySelector('.metrics'); if (strip) metricObserver.observe(strip);
+  } else counters.forEach(countUp);
+
+  // Expandable engineering case studies: problem → design → outcome.
+  const caseStudies = [
+    {problem:'Language-specific rules were coupled to the central processing pipeline, making new locale support expensive to maintain.',design:'A resolver-manager architecture routes each locale to an isolated plugin. Each plugin composes language rules, G2P and normalisation for locale-specific text patterns.',flow:['Input text','Locale resolver','Language plugin','Rules + G2P','Speech-ready text'],outcome:'New-language onboarding moved from two weeks to three days — an 80% reduction.'},
+    {problem:'Model initialisation was slow and memory-heavy, while concurrent inference could trigger GPU memory failures.',design:'Lazy loading and thread-safe initialisation control model creation; resource pooling avoids repeated setup. Controlled batching, workload partitioning and memory isolation stabilise inference.',flow:['Service start','Lazy model load','Thread-safe init','Batch + isolate','Inference'],outcome:'Deployment/startup time fell from 30 minutes to under two minutes, with 60% lower memory use.'},
+    {problem:'Repeated phoneme prediction across multilingual workloads caused avoidable model computation and request latency.',design:'A distributed Redis cache stores reusable phoneme predictions. Requests check the cache first and invoke model inference only on misses.',flow:['Request','Redis lookup','Cache hit / miss','Model on miss','Cached result'],outcome:'85% cache hit rate across 40+ languages; cached phoneme prediction accelerated by 20–100×.'},
+    {problem:'Comparing speech and text models across locales required repeatable evaluation rather than disconnected manual runs.',design:'A staged pipeline handles preparation, synthesis, judging and publishing. Parallel locale execution, resumable runs, retries and failure isolation make evaluations repeatable; Gemini multimodal judging is paired with human review.',flow:['Prepare','Synthesize','Gemini + human judge','Aggregate','Publish'],outcome:'A single evaluation platform benchmarks 10 models across 20+ locales and 15+ linguistic categories.'},
+    {problem:'Multilingual speech datasets need consistent annotation, phonetic validation and audio-quality review.',design:'Distributed FastAPI services with MongoDB and Redis support concurrent text–audio annotation workflows, IPA validation and audio evaluation. Automated dataset validation and parallel evaluation improve throughput.',flow:['Text + audio','Annotation API','IPA validation','Audio evaluation','Dataset'],outcome:'A reusable annotation and evaluation foundation for multilingual TTS data workflows.'},
+    {problem:'AI workloads need asynchronous execution without coupling long-running processing to request handling.',design:'FastAPI services dispatch work through Celery and AWS SQS, with Redis Streams supporting asynchronous coordination and decoupled processing.',flow:['API request','Task dispatch','SQS / Celery','Worker execution','Result'],outcome:'Decoupled backend services for concurrent AI workload processing; mentored a four-person engineering team.'},
+    {problem:'Speech model quality depends on data quality and linguistic tagging, not just model inference.',design:'Speech samples are checked using PESQ, DNSMOS and learned audio-aesthetic models. French POS tagging was evaluated with Flair and distilled multilingual embeddings, balancing accuracy, tokenizer compatibility and latency.',flow:['Speech samples','Quality metrics','Filter / review','POS tagging','TTS pipeline'],outcome:'More systematic speech-data filtering and model evaluation for production TTS workflows.'},
+    {problem:'Production text normalisation and transliteration needed a deployable service and repeatable distribution workflow.',design:'A FastAPI service integrated AI4Bharat XlitEngine on EC2. Docker multi-stage builds and self-terminating build instances reduced idle compute; encrypted model delivery and license enforcement supported enterprise distribution.',flow:['Text request','FastAPI','XlitEngine','Normalise / transliterate','Response'],outcome:'A cloud-hosted real-time multilingual transliteration and normalisation service.'}
+  ];
+  document.querySelectorAll('.work-card').forEach((card, index) => {
+    const study = caseStudies[index]; if (!study) return;
+    const button = document.createElement('button');
+    button.className = 'case-toggle'; button.type = 'button'; button.setAttribute('aria-expanded','false');
+    button.innerHTML = '<span class="plus" aria-hidden="true">+</span> Explore engineering details';
+    const detail = document.createElement('div'); detail.className = 'case-detail'; detail.hidden = false;
+    const inner = document.createElement('div');
+    inner.className = 'case-detail-inner';
+    const flow = study.flow.map((step,i) => (i ? '<b>→</b>' : '') + '<span>' + step + '</span>').join('');
+    inner.innerHTML = '<p><strong>Problem:</strong> ' + study.problem + '</p><p><strong>Design:</strong> ' + study.design + '</p><div class="flowline" aria-label="Architecture flow">' + flow + '</div><p><strong>Outcome:</strong> ' + study.outcome + '</p>';
+    detail.appendChild(inner); card.append(button,detail);
+    button.addEventListener('click', () => {
+      const open = card.classList.toggle('is-open');
+      button.setAttribute('aria-expanded', String(open));
+      button.lastElementChild.textContent = open ? 'Close details' : 'Explore engineering details';
+    });
+  });
+
+  // Keep navigation context visible while scrolling.
+  const sections = [...document.querySelectorAll('main section[id]')];
+  if ('IntersectionObserver' in window) {
+    const navObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+      if (entry.isIntersecting) document.querySelectorAll('.navlinks a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id));
+    }), {rootMargin:'-30% 0px -60% 0px'});
+    sections.forEach(section => navObserver.observe(section));
+  }
+
+  // Small ambient movement on desktop only; content remains fully usable without it.
+  if (!reduceMotion && window.matchMedia('(pointer:fine)').matches) {
+    const glow = document.querySelector('.ambient-one');
+    window.addEventListener('pointermove', e => {
+      if (glow) glow.style.transform = 'translate(' + ((e.clientX / innerWidth - .5) * 34) + 'px,' + ((e.clientY / innerHeight - .5) * 28) + 'px)';
+    }, {passive:true});
+  }
+  const year = document.getElementById('year'); if (year) year.textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
